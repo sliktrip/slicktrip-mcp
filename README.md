@@ -1,6 +1,8 @@
 <img src="assets/logo.png" width="72" alt="SlickTrip">
 
 # SlickTrip for AI assistants
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sliktrip-slicktrip-mcp-9b890305/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sliktrip-slicktrip-mcp-9b890305)
+
 
 Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts, inside your AI assistant.
 
